@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,879 · **Forks**: 825 · **Open issues**: 1,901 · **Contributors**: 169
+- **Stars**: 14,926 · **Forks**: 827 · **Open issues**: 1,902 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3292 · **Open PRs**: 153 · **Closed issues**: 1100 · **Open issues**: 801 · **Commits**: 4369
+- **Releases**: 86 · **Merged PRs**: 3292 · **Open PRs**: 160 · **Closed issues**: 1100 · **Open issues**: 802 · **Commits**: 4369
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 51 | 20 | 1 | 23 | 0 |
-| last60d | 2026-09-30 | 0 | 98 | 39 | 4 | 40 | 0 |
-| 90d | 2026-08-31 | 0 | 141 | 55 | 5 | 52 | 0 |
-| last180d | 2026-06-02 | 1 | 250 | 87 | 13 | 85 | 0 |
-| 360d | 2025-12-04 | 2 | 413 | 108 | 28 | 174 | 0 |
-| last720d | 2024-12-09 | 11 | 835 | 129 | 105 | 367 | 838 |
+| 30d | 2026-10-31 | 0 | 50 | 27 | 0 | 24 | 47 |
+| last60d | 2026-10-01 | 0 | 89 | 45 | 4 | 41 | 85 |
+| 90d | 2026-09-01 | 0 | 136 | 61 | 4 | 53 | 123 |
+| last180d | 2026-06-03 | 1 | 247 | 94 | 13 | 86 | 246 |
+| 360d | 2025-12-05 | 2 | 413 | 115 | 28 | 175 | 410 |
+| last720d | 2024-12-10 | 11 | 832 | 136 | 105 | 367 | 837 |
 
 ## Release assets
 
@@ -114,6 +114,18 @@ Lowest-scoring checks:
 | [latest-mac.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-mac.yml) | 805 B | `other` |
 | [latest.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest.yml) | 346 B | `other` |
 
+## Distribution status
+
+Reported by **25** distros on [repology.org](https://repology.org/project/kopia). **19** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.23.1` | ✅ latest |
+| Fedora rawhide | `0.23.1` | ✅ latest |
+| Nix unstable | `0.23.1` | ✅ latest |
+| Void | `0.17.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.23.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kopia` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -123,4 +135,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:09Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:08:30Z._
