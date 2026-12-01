@@ -14,11 +14,11 @@ x install kopia
 
 ## Code insight
 
-Total: **128,341** lines of code across **1092** files in the top 5 languages.
+Total: **128,455** lines of code across **1093** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 118,811 | 9,685 | 33,547 | 1057 |
+| Go | 118,925 | 9,702 | 33,577 | 1058 |
 | Json | 5,473 | 0 | 0 | 5 |
 | JavaScript | 1,462 | 102 | 265 | 10 |
 | Makefile | 707 | 86 | 222 | 5 |
@@ -26,13 +26,13 @@ Total: **128,341** lines of code across **1092** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.8 / 10**
+Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.23.1` (2026-06-16)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-01
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 14,926 · **Forks**: 827 · **Open issues**: 1,902 · **Contributors**: 169
+- **Stars**: 14,964 · **Forks**: 828 · **Open issues**: 1,902 · **Contributors**: 169
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3292 · **Open PRs**: 160 · **Closed issues**: 1100 · **Open issues**: 802 · **Commits**: 4369
+- **Releases**: 86 · **Merged PRs**: 3299 · **Open PRs**: 156 · **Closed issues**: 1100 · **Open issues**: 802 · **Commits**: 4376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 50 | 27 | 0 | 24 | 47 |
-| last60d | 2026-10-01 | 0 | 89 | 45 | 4 | 41 | 85 |
-| 90d | 2026-09-01 | 0 | 136 | 61 | 4 | 53 | 123 |
-| last180d | 2026-06-03 | 1 | 247 | 94 | 13 | 86 | 246 |
-| 360d | 2025-12-05 | 2 | 413 | 115 | 28 | 175 | 410 |
-| last720d | 2024-12-10 | 11 | 832 | 136 | 105 | 367 | 837 |
+| 30d | 2026-11-01 | 0 | 50 | 24 | 0 | 24 | 54 |
+| last60d | 2026-10-02 | 0 | 95 | 42 | 3 | 41 | 92 |
+| 90d | 2026-09-02 | 0 | 141 | 57 | 4 | 53 | 130 |
+| last180d | 2026-06-04 | 1 | 250 | 90 | 13 | 85 | 253 |
+| 360d | 2025-12-06 | 2 | 420 | 112 | 28 | 175 | 417 |
+| last720d | 2024-12-11 | 11 | 839 | 133 | 105 | 365 | 841 |
 
 ## Release assets
 
@@ -114,18 +114,6 @@ Lowest-scoring checks:
 | [latest-mac.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-mac.yml) | 805 B | `other` |
 | [latest.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest.yml) | 346 B | `other` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/kopia). **19** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.23.1` | ✅ latest |
-| Fedora rawhide | `0.23.1` | ✅ latest |
-| Nix unstable | `0.23.1` | ✅ latest |
-| Void | `0.17.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.23.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kopia` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -135,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:08:30Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:15:20Z._
