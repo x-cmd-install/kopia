@@ -199,6 +199,19 @@
     - nadir-ishiguro@github
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kopia
+  visiblename: kopia
+  version: 0.23.1
+  origversion: null
+  status: newest
+  summary: Cross-platform backup tool with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication
+  maintainers:
+    - bigras.bruno@gmail.com
+    - nix@nkilian.org
+    - nadir-ishiguro@github
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kopia
   visiblename: kopia
