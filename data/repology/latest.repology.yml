@@ -1,3 +1,29 @@
+- repo: slackbuilds
+  srcname: system/kopia
+  visiblename: system/kopia
+  version: 0.23.1
+  origversion: null
+  status: newest
+  maintainers:
+    - rizitis@gmail.com
+  categories:
+    - system
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: kopia
+  binnames:
+    - kopia
+    - kopia-debuginfo
+    - kopia-debugsource
+  visiblename: kopia
+  version: 0.23.1
+  origversion: 0.23.1-1.4
+  status: newest
+  summary: Cross-platform backup tool with fast incremental backups
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: alt_p11
   srcname: kopia
   binnames:
@@ -237,22 +263,6 @@
     - denis@openbsd.org
   categories:
     - sysutils
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: kopia
-  binnames:
-    - kopia
-    - kopia-debuginfo
-    - kopia-debugsource
-  visiblename: kopia
-  version: 0.23.1
-  origversion: 0.23.1-1.4
-  status: newest
-  summary: Cross-platform backup tool with fast incremental backups
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: scoop
   subrepo: main
   binname: kopia
@@ -262,16 +272,6 @@
   status: newest
   licenses:
     - Apache-2.0
-- repo: slackbuilds
-  srcname: system/kopia
-  visiblename: system/kopia
-  version: 0.23.1
-  origversion: null
-  status: newest
-  maintainers:
-    - rizitis@gmail.com
-  categories:
-    - system
 - repo: terra_rawhide
   srcname: kopia
   binname: kopia
