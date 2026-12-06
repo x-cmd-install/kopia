@@ -48,22 +48,22 @@ x install kopia
 
 ## 流行度
 
-- **Star**: 15,030 · **Fork**: 835 · **开放 issue**: 1,903 · **贡献者**: 169
+- **Star**: 15,046 · **Fork**: 835 · **开放 issue**: 1,903 · **贡献者**: 169
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 3323 · **开放 PR**: 156 · **已关闭 issue**: 1100 · **开放 issue**: 803 · **提交数**: 4400
+- **发布数**: 86 · **已合并 PR**: 3323 · **开放 PR**: 157 · **已关闭 issue**: 1100 · **开放 issue**: 803 · **提交数**: 4400
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 72 | 23 | 0 | 22 | 78 |
-| last60d | 2026-10-06 | 0 | 112 | 40 | 3 | 40 | 116 |
-| 90d | 2026-09-06 | 0 | 149 | 54 | 4 | 52 | 154 |
-| last180d | 2026-06-08 | 1 | 273 | 89 | 13 | 85 | 277 |
-| 360d | 2025-12-10 | 2 | 441 | 111 | 27 | 174 | 441 |
-| last720d | 2024-12-15 | 11 | 863 | 133 | 105 | 363 | 865 |
+| 30d | 2026-11-06 | 0 | 72 | 24 | 0 | 22 | 73 |
+| last60d | 2026-10-07 | 0 | 112 | 41 | 3 | 39 | 107 |
+| 90d | 2026-09-07 | 0 | 146 | 55 | 4 | 52 | 140 |
+| last180d | 2026-06-09 | 1 | 271 | 90 | 13 | 85 | 269 |
+| 360d | 2025-12-11 | 2 | 441 | 112 | 27 | 174 | 440 |
+| last720d | 2024-12-16 | 11 | 861 | 134 | 105 | 362 | 865 |
 
 ## Release 资产
 
@@ -114,6 +114,18 @@ x install kopia
 | [latest-mac.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-mac.yml) | 805 B | `other` |
 | [latest.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest.yml) | 346 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kopia) 上共有 **26** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.23.1` | ✅ latest |
+| Fedora rawhide | `0.23.1` | ✅ latest |
+| Nix unstable | `0.23.1` | ✅ latest |
+| Void | `0.17.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.23.1` | ✅ latest |
+
 ## 改进这些数据
 
 kopia 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kopia` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -123,4 +135,4 @@ kopia 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:21:31Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:42:23Z._
