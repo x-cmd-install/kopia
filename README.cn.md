@@ -30,7 +30,7 @@ x install kopia
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 5/12 approved changesets -- score normalized to 4
+- **Code-Review** (4/10) — Found 6/13 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,22 +48,22 @@ x install kopia
 
 ## 流行度
 
-- **Star**: 15,090 · **Fork**: 843 · **开放 issue**: 1,904 · **贡献者**: 169
+- **Star**: 15,107 · **Fork**: 845 · **开放 issue**: 1,904 · **贡献者**: 169
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 3330 · **开放 PR**: 160 · **已关闭 issue**: 1100 · **开放 issue**: 804 · **提交数**: 4407
+- **发布数**: 86 · **已合并 PR**: 3331 · **开放 PR**: 161 · **已关闭 issue**: 1100 · **开放 issue**: 804 · **提交数**: 4408
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 75 | 26 | 0 | 22 | 80 |
-| last60d | 2026-10-09 | 0 | 116 | 43 | 1 | 40 | 114 |
-| 90d | 2026-09-09 | 0 | 150 | 57 | 4 | 53 | 147 |
-| last180d | 2026-06-11 | 1 | 275 | 93 | 13 | 86 | 276 |
-| 360d | 2025-12-13 | 2 | 448 | 115 | 27 | 174 | 447 |
-| last720d | 2024-12-18 | 11 | 868 | 137 | 104 | 363 | 872 |
+| 30d | 2026-11-09 | 0 | 76 | 26 | 0 | 22 | 81 |
+| last60d | 2026-10-10 | 0 | 117 | 44 | 1 | 39 | 115 |
+| 90d | 2026-09-10 | 0 | 147 | 56 | 4 | 52 | 148 |
+| last180d | 2026-06-12 | 1 | 276 | 94 | 13 | 85 | 277 |
+| 360d | 2025-12-14 | 2 | 449 | 116 | 27 | 174 | 448 |
+| last720d | 2024-12-19 | 11 | 869 | 138 | 104 | 363 | 873 |
 
 ## Release 资产
 
@@ -123,4 +123,4 @@ kopia 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T13:02:54Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:56:20Z._
