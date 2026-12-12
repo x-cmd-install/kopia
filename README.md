@@ -26,13 +26,13 @@ Total: **128,573** lines of code across **1094** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.9 / 10**
+Overall score: **6.8 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 7/15 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 25 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.23.1` (2026-06-16)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 15,135 · **Forks**: 849 · **Open issues**: 1,905 · **Contributors**: 171
+- **Stars**: 15,122 · **Forks**: 846 · **Open issues**: 1,906 · **Contributors**: 171
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3332 · **Open PRs**: 166 · **Closed issues**: 1100 · **Open issues**: 805 · **Commits**: 4409
+- **Releases**: 86 · **Merged PRs**: 3333 · **Open PRs**: 166 · **Closed issues**: 1100 · **Open issues**: 806 · **Commits**: 4410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 72 | 31 | 0 | 21 | 82 |
-| last60d | 2026-10-12 | 0 | 115 | 48 | 1 | 39 | 116 |
-| 90d | 2026-09-12 | 0 | 148 | 60 | 4 | 52 | 149 |
-| last180d | 2026-06-14 | 1 | 277 | 98 | 13 | 86 | 278 |
-| 360d | 2025-12-16 | 2 | 449 | 121 | 26 | 175 | 449 |
-| last720d | 2024-12-21 | 11 | 870 | 143 | 104 | 364 | 874 |
+| 30d | 2026-11-12 | 0 | 73 | 27 | 0 | 19 | 83 |
+| last60d | 2026-10-13 | 0 | 114 | 47 | 1 | 39 | 117 |
+| 90d | 2026-09-13 | 0 | 146 | 60 | 4 | 53 | 150 |
+| last180d | 2026-06-15 | 1 | 275 | 98 | 13 | 87 | 279 |
+| 360d | 2025-12-17 | 2 | 450 | 121 | 26 | 175 | 450 |
+| last720d | 2024-12-22 | 11 | 871 | 143 | 104 | 365 | 874 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:33:31Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:45:36Z._

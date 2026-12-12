@@ -26,13 +26,13 @@ x install kopia
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.9 / 10**
+总评分: **6.8 / 10**
 
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 7/15 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 25 existing vulnerabilities detected
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install kopia
 ## 发布
 
 - **最新版本**: `v0.23.1` (2026-06-16)
-- **最近提交**: 2026-12-09
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 44 个
 
 ## 流行度
 
-- **Star**: 15,135 · **Fork**: 849 · **开放 issue**: 1,905 · **贡献者**: 171
+- **Star**: 15,122 · **Fork**: 846 · **开放 issue**: 1,906 · **贡献者**: 171
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 3332 · **开放 PR**: 166 · **已关闭 issue**: 1100 · **开放 issue**: 805 · **提交数**: 4409
+- **发布数**: 86 · **已合并 PR**: 3333 · **开放 PR**: 166 · **已关闭 issue**: 1100 · **开放 issue**: 806 · **提交数**: 4410
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 72 | 31 | 0 | 21 | 82 |
-| last60d | 2026-10-12 | 0 | 115 | 48 | 1 | 39 | 116 |
-| 90d | 2026-09-12 | 0 | 148 | 60 | 4 | 52 | 149 |
-| last180d | 2026-06-14 | 1 | 277 | 98 | 13 | 86 | 278 |
-| 360d | 2025-12-16 | 2 | 449 | 121 | 26 | 175 | 449 |
-| last720d | 2024-12-21 | 11 | 870 | 143 | 104 | 364 | 874 |
+| 30d | 2026-11-12 | 0 | 73 | 27 | 0 | 19 | 83 |
+| last60d | 2026-10-13 | 0 | 114 | 47 | 1 | 39 | 117 |
+| 90d | 2026-09-13 | 0 | 146 | 60 | 4 | 53 | 150 |
+| last180d | 2026-06-15 | 1 | 275 | 98 | 13 | 87 | 279 |
+| 360d | 2025-12-17 | 2 | 450 | 121 | 26 | 175 | 450 |
+| last720d | 2024-12-22 | 11 | 871 | 143 | 104 | 365 | 874 |
 
 ## Release 资产
 
@@ -123,4 +123,4 @@ kopia 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:33:34Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:45:37Z._
