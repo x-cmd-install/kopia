@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.23.1` (2026-06-16)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 15,104 · **Forks**: 854 · **Open issues**: 1,909 · **Contributors**: 172
+- **Stars**: 15,116 · **Forks**: 854 · **Open issues**: 1,909 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3349 · **Open PRs**: 173 · **Closed issues**: 1101 · **Open issues**: 808 · **Commits**: 4426
+- **Releases**: 86 · **Merged PRs**: 3350 · **Open PRs**: 173 · **Closed issues**: 1101 · **Open issues**: 808 · **Commits**: 4427
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 82 | 32 | 0 | 17 | 76 |
-| last60d | 2026-10-18 | 0 | 122 | 48 | 2 | 38 | 121 |
-| 90d | 2026-09-18 | 0 | 161 | 65 | 5 | 50 | 164 |
-| last180d | 2026-06-20 | 0 | 278 | 103 | 13 | 87 | 282 |
-| 360d | 2025-12-22 | 2 | 466 | 127 | 26 | 175 | 466 |
-| last720d | 2024-12-27 | 11 | 885 | 150 | 104 | 367 | 890 |
+| 30d | 2026-11-18 | 0 | 82 | 32 | 0 | 17 | 77 |
+| last60d | 2026-10-19 | 0 | 119 | 48 | 2 | 37 | 122 |
+| 90d | 2026-09-19 | 0 | 162 | 65 | 5 | 50 | 165 |
+| last180d | 2026-06-21 | 0 | 279 | 103 | 13 | 87 | 283 |
+| 360d | 2025-12-23 | 2 | 467 | 127 | 26 | 175 | 467 |
+| last720d | 2024-12-28 | 11 | 884 | 150 | 104 | 367 | 891 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:19:10Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:12:32Z._
