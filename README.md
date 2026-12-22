@@ -14,11 +14,11 @@ x install kopia
 
 ## Code insight
 
-Total: **129,088** lines of code across **1098** files in the top 5 languages.
+Total: **129,094** lines of code across **1099** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 119,529 | 9,824 | 33,801 | 1063 |
+| Go | 119,535 | 9,826 | 33,803 | 1064 |
 | Json | 5,502 | 0 | 0 | 5 |
 | JavaScript | 1,462 | 102 | 265 | 10 |
 | Makefile | 707 | 86 | 222 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.23.1` (2026-06-16)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-22
 - **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 15,140 · **Forks**: 856 · **Open issues**: 1,910 · **Contributors**: 172
+- **Stars**: 15,148 · **Forks**: 857 · **Open issues**: 1,911 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3350 · **Open PRs**: 178 · **Closed issues**: 1102 · **Open issues**: 808 · **Commits**: 4427
+- **Releases**: 86 · **Merged PRs**: 3355 · **Open PRs**: 173 · **Closed issues**: 1102 · **Open issues**: 809 · **Commits**: 4432
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 59 | 36 | 0 | 18 | 58 |
-| last60d | 2026-10-22 | 0 | 117 | 51 | 2 | 35 | 120 |
-| 90d | 2026-09-22 | 0 | 160 | 67 | 5 | 51 | 160 |
-| last180d | 2026-06-24 | 0 | 272 | 107 | 12 | 86 | 275 |
-| 360d | 2025-12-26 | 2 | 467 | 132 | 26 | 175 | 467 |
-| last720d | 2024-12-31 | 11 | 880 | 155 | 105 | 364 | 883 |
+| 30d | 2026-11-22 | 0 | 60 | 31 | 0 | 18 | 63 |
+| last60d | 2026-10-23 | 0 | 122 | 46 | 2 | 36 | 125 |
+| 90d | 2026-09-23 | 0 | 165 | 62 | 5 | 52 | 165 |
+| last180d | 2026-06-25 | 0 | 277 | 102 | 12 | 86 | 280 |
+| 360d | 2025-12-27 | 2 | 472 | 127 | 26 | 176 | 472 |
+| last720d | 2025-01-01 | 11 | 881 | 150 | 105 | 365 | 888 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:12:09Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:25Z._
