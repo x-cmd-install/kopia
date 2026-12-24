@@ -14,11 +14,11 @@ x install kopia
 
 ## Code insight
 
-Total: **129,198** lines of code across **1099** files in the top 5 languages.
+Total: **129,211** lines of code across **1099** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 119,639 | 9,849 | 33,851 | 1064 |
+| Go | 119,652 | 9,853 | 33,859 | 1064 |
 | Json | 5,502 | 0 | 0 | 5 |
 | JavaScript | 1,462 | 102 | 265 | 10 |
 | Makefile | 707 | 86 | 222 | 5 |
@@ -26,13 +26,13 @@ Total: **129,198** lines of code across **1099** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (4/10) — Found 5/11 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,161 · **Forks**: 857 · **Open issues**: 1,911 · **Contributors**: 173
+- **Stars**: 15,169 · **Forks**: 862 · **Open issues**: 1,911 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3356 · **Open PRs**: 173 · **Closed issues**: 1103 · **Open issues**: 808 · **Commits**: 4433
+- **Releases**: 86 · **Merged PRs**: 3357 · **Open PRs**: 174 · **Closed issues**: 1103 · **Open issues**: 808 · **Commits**: 4434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 61 | 29 | 0 | 15 | 64 |
-| last60d | 2026-10-24 | 0 | 123 | 46 | 2 | 36 | 126 |
-| 90d | 2026-09-24 | 0 | 166 | 61 | 5 | 51 | 166 |
-| last180d | 2026-06-26 | 0 | 278 | 102 | 12 | 86 | 281 |
-| 360d | 2025-12-28 | 2 | 473 | 127 | 26 | 176 | 473 |
-| last720d | 2025-01-02 | 11 | 882 | 150 | 106 | 364 | 889 |
+| 30d | 2026-11-24 | 0 | 62 | 29 | 0 | 15 | 65 |
+| last60d | 2026-10-25 | 0 | 122 | 46 | 2 | 34 | 127 |
+| 90d | 2026-09-25 | 0 | 166 | 62 | 5 | 51 | 167 |
+| last180d | 2026-06-27 | 0 | 278 | 103 | 12 | 85 | 282 |
+| 360d | 2025-12-29 | 2 | 474 | 128 | 26 | 176 | 474 |
+| last720d | 2025-01-03 | 11 | 883 | 151 | 106 | 364 | 890 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:17Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:22Z._
