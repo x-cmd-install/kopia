@@ -1,29 +1,16 @@
-- repo: slackbuilds
-  srcname: system/kopia
-  visiblename: system/kopia
-  version: 0.23.1
-  origversion: null
-  status: newest
-  maintainers:
-    - rizitis@gmail.com
-  categories:
-    - system
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
+- repo: nix_stable_25_11
   srcname: kopia
-  binnames:
-    - kopia
-    - kopia-debuginfo
-    - kopia-debugsource
   visiblename: kopia
-  version: 0.23.1
-  origversion: 0.23.1-1.4
-  status: newest
-  summary: Cross-platform backup tool with fast incremental backups
+  version: 0.22.3
+  origversion: null
+  status: outdated
+  summary: Cross-platform backup tool with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication
+  maintainers:
+    - bigras.bruno@gmail.com
+    - nix@blenderfreaky.de
+    - nadir-ishiguro@github
   licenses:
     - Apache-2.0
-  categories:
-    - Unspecified
 - repo: alt_p11
   srcname: kopia
   binnames:
@@ -101,7 +88,7 @@
   binname: kopia
   visiblename: sysutils/kopia
   version: 0.23.1
-  origversion: 0.23.1_7
+  origversion: 0.23.1_8
   status: newest
   summary: Fast and secure open-source backup/restore tool
   maintainers:
@@ -199,19 +186,6 @@
     - bigras.bruno@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: kopia
-  visiblename: kopia
-  version: 0.22.3
-  origversion: null
-  status: outdated
-  summary: Cross-platform backup tool with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication
-  maintainers:
-    - bigras.bruno@gmail.com
-    - nix@blenderfreaky.de
-    - nadir-ishiguro@github
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: kopia
   visiblename: kopia
@@ -263,6 +237,22 @@
     - denis@openbsd.org
   categories:
     - sysutils
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: kopia
+  binnames:
+    - kopia
+    - kopia-debuginfo
+    - kopia-debugsource
+  visiblename: kopia
+  version: 0.23.1
+  origversion: 0.23.1-1.5
+  status: newest
+  summary: Cross-platform backup tool with fast incremental backups
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: scoop
   subrepo: main
   binname: kopia
@@ -272,6 +262,16 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: slackbuilds
+  srcname: system/kopia
+  visiblename: system/kopia
+  version: 0.23.1
+  origversion: null
+  status: newest
+  maintainers:
+    - rizitis@gmail.com
+  categories:
+    - system
 - repo: terra_rawhide
   srcname: kopia
   binname: kopia
@@ -328,6 +328,30 @@
     - Apache-2.0 AND CC0-1.0 AND Apache-2.0 AND LGPL-3.0-or-later AND MIT AND (MIT AND (BSD-3-Clause AND LGPL-2.1-or-later AND Apache-2.0 AND IJG AND MIT AND GPL-2.0-or-later AND ISC AND OpenSSL AND (MPL-1.1 OR GPL-2.0-only OR LGPL-2.0-only)))
   categories:
     - Unspecified
+- repo: vaur
+  srcname: kopia
+  binname: kopia
+  visiblename: kopia
+  version: 0.23.1
+  origversion: 0.23.1-1
+  status: newest
+  summary: A cross-platform backup-tool with encryption, deduplication, compression and cloud support.
+  maintainers:
+    - gromit@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: kopia-bin
+  binname: kopia-bin
+  visiblename: kopia-bin
+  version: 0.23.1
+  origversion: 0.23.1-1
+  status: newest
+  summary: A cross-platform backup-tool with encryption, deduplication, compression and cloud support.
+  maintainers:
+    - jtprince@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: kopia
