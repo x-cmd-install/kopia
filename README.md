@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -44,87 +44,25 @@ Lowest-scoring checks:
 
 - **Latest**: `v0.23.1` (2026-06-16)
 - **Last commit**: 2026-12-23
-- **Assets in release**: 44
 
 ## Popularity
 
-- **Stars**: 15,177 · **Forks**: 863 · **Open issues**: 1,912 · **Contributors**: 173
+- **Stars**: 15,181 · **Forks**: 865 · **Open issues**: 1,913 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3357 · **Open PRs**: 177 · **Closed issues**: 1103 · **Open issues**: 809 · **Commits**: 4434
+- **Releases**: 86 · **Merged PRs**: 3357 · **Open PRs**: 181 · **Closed issues**: 1103 · **Open issues**: 810 · **Commits**: 4434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 62 | 31 | 0 | 16 | 65 |
-| last60d | 2026-10-26 | 0 | 122 | 49 | 2 | 35 | 127 |
-| 90d | 2026-09-26 | 0 | 166 | 65 | 5 | 51 | 167 |
-| last180d | 2026-06-28 | 0 | 278 | 104 | 12 | 86 | 282 |
-| 360d | 2025-12-30 | 2 | 474 | 131 | 26 | 177 | 474 |
-| last720d | 2025-01-04 | 11 | 883 | 154 | 105 | 363 | 890 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [builder-debug.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/builder-debug.yml) | 2.5 KiB | `other` |
-| [CHANGELOG.md](https://github.com/kopia/kopia/releases/download/v0.23.1/CHANGELOG.md) | 1.9 KiB | `other` |
-| [change_log.md](https://github.com/kopia/kopia/releases/download/v0.23.1/change_log.md) | 541 B | `other` |
-| [checksums.txt](https://github.com/kopia/kopia/releases/download/v0.23.1/checksums.txt) | 3.9 KiB | `other` |
-| [checksums.txt.sig](https://github.com/kopia/kopia/releases/download/v0.23.1/checksums.txt.sig) | 566 B | `other` |
-| [kopia-0.23.1-freebsd-experimental-arm.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-freebsd-experimental-arm.tar.gz) | 14.7 MiB | `native/linux/arm` |
-| [kopia-0.23.1-freebsd-experimental-arm64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-freebsd-experimental-arm64.tar.gz) | 14.2 MiB | `native/linux/arm64` |
-| [kopia-0.23.1-freebsd-experimental-x64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-freebsd-experimental-x64.tar.gz) | 15.8 MiB | `native/unknown` |
-| [kopia-0.23.1-linux-arm.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-linux-arm.tar.gz) | 15.0 MiB | `native/linux/arm` |
-| [kopia-0.23.1-linux-arm64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-linux-arm64.tar.gz) | 14.6 MiB | `native/linux/arm64` |
-| [kopia-0.23.1-linux-x64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-linux-x64.tar.gz) | 16.2 MiB | `native/unknown` |
-| [kopia-0.23.1-macOS-arm64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-macOS-arm64.tar.gz) | 14.6 MiB | `native/darwin/arm64` |
-| [kopia-0.23.1-macOS-universal.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-macOS-universal.tar.gz) | 31.1 MiB | `native/darwin/x64` |
-| [kopia-0.23.1-macOS-x64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-macOS-x64.tar.gz) | 16.6 MiB | `native/darwin/x64` |
-| [kopia-0.23.1-openbsd-experimental-arm.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-openbsd-experimental-arm.tar.gz) | 14.8 MiB | `native/linux/arm` |
-| [kopia-0.23.1-openbsd-experimental-arm64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-openbsd-experimental-arm64.tar.gz) | 14.4 MiB | `native/linux/arm64` |
-| [kopia-0.23.1-openbsd-experimental-x64.tar.gz](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-openbsd-experimental-x64.tar.gz) | 16.0 MiB | `native/unknown` |
-| [kopia-0.23.1-windows-x64.zip](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1-windows-x64.zip) | 16.1 MiB | `native/win/x64` |
-| [kopia-0.23.1.aarch64.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1.aarch64.rpm) | 14.6 MiB | `runtime/rpm/aarch64` |
-| [kopia-0.23.1.armhfp.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1.armhfp.rpm) | 15.0 MiB | `other` |
-| [kopia-0.23.1.x86_64.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-0.23.1.x86_64.rpm) | 16.2 MiB | `runtime/rpm/x86_64` |
-| [kopia-ui-0.23.1.aarch64.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui-0.23.1.aarch64.rpm) | 84.7 MiB | `runtime/rpm/aarch64` |
-| [kopia-ui-0.23.1.armv7l.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui-0.23.1.armv7l.rpm) | 83.4 MiB | `other` |
-| [kopia-ui-0.23.1.x86_64.rpm](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui-0.23.1.x86_64.rpm) | 91.2 MiB | `runtime/rpm/x86_64` |
-| [kopia-ui_0.23.1_amd64.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui_0.23.1_amd64.deb) | 103.1 MiB | `runtime/deb/amd64` |
-| [kopia-ui_0.23.1_arm64.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui_0.23.1_arm64.deb) | 96.4 MiB | `runtime/deb/arm64` |
-| [kopia-ui_0.23.1_armv7l.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia-ui_0.23.1_armv7l.deb) | 94.0 MiB | `other` |
-| [KopiaUI-0.23.1-arm64-mac.zip](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-arm64-mac.zip) | 137.1 MiB | `other` |
-| [KopiaUI-0.23.1-arm64.AppImage](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-arm64.AppImage) | 131.4 MiB | `other` |
-| [KopiaUI-0.23.1-arm64.dmg](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-arm64.dmg) | 142.3 MiB | `other` |
-| [KopiaUI-0.23.1-armv7l.AppImage](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-armv7l.AppImage) | 120.3 MiB | `other` |
-| [KopiaUI-0.23.1-mac.zip](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-mac.zip) | 143.8 MiB | `other` |
-| [KopiaUI-0.23.1-win.zip](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1-win.zip) | 149.2 MiB | `other` |
-| [KopiaUI-0.23.1.AppImage](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1.AppImage) | 132.3 MiB | `other` |
-| [KopiaUI-0.23.1.dmg](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-0.23.1.dmg) | 148.9 MiB | `other` |
-| [KopiaUI-Setup-0.23.1.exe](https://github.com/kopia/kopia/releases/download/v0.23.1/KopiaUI-Setup-0.23.1.exe) | 108.0 MiB | `other` |
-| [kopia_0.23.1_linux_amd64.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_amd64.deb) | 16.3 MiB | `native/linux/x64` |
-| [kopia_0.23.1_linux_arm64.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_arm64.deb) | 14.7 MiB | `native/linux/arm64` |
-| [kopia_0.23.1_linux_armhf.deb](https://github.com/kopia/kopia/releases/download/v0.23.1/kopia_0.23.1_linux_armhf.deb) | 15.1 MiB | `native/linux/arm` |
-| [latest-linux-arm.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-linux-arm.yml) | 695 B | `native/linux/arm` |
-| [latest-linux-arm64.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-linux-arm64.yml) | 694 B | `native/linux/arm64` |
-| [latest-linux.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-linux.yml) | 681 B | `other` |
-| [latest-mac.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest-mac.yml) | 805 B | `other` |
-| [latest.yml](https://github.com/kopia/kopia/releases/download/v0.23.1/latest.yml) | 346 B | `other` |
-
-## Distribution status
-
-Reported by **28** distros on [repology.org](https://repology.org/project/kopia). **22** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.23.1` | ✅ latest |
-| Fedora rawhide | `0.23.1` | ✅ latest |
-| Nix unstable | `0.23.1` | ✅ latest |
-| Void | `0.17.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.23.1` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 62 | 33 | 0 | 16 | 65 |
+| last60d | 2026-10-27 | 0 | 122 | 53 | 2 | 36 | 127 |
+| 90d | 2026-09-27 | 0 | 163 | 69 | 5 | 51 | 167 |
+| last180d | 2026-06-29 | 0 | 278 | 107 | 12 | 87 | 282 |
+| 360d | 2025-12-31 | 2 | 474 | 135 | 26 | 177 | 474 |
+| last720d | 2025-01-05 | 11 | 883 | 158 | 105 | 364 | 890 |
 
 ## Improve this data
 
@@ -135,4 +73,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:58:59Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:34:35Z._
