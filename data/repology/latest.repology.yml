@@ -1,14 +1,12 @@
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: kopia
   visiblename: kopia
-  version: 0.22.3
+  version: 0.19.0
   origversion: null
   status: outdated
   summary: Cross-platform backup tool with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication
   maintainers:
     - bigras.bruno@gmail.com
-    - nix@blenderfreaky.de
-    - nadir-ishiguro@github
   licenses:
     - Apache-2.0
 - repo: alt_p11
@@ -175,15 +173,17 @@
     - bigras.bruno@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: kopia
   visiblename: kopia
-  version: 0.19.0
+  version: 0.22.3
   origversion: null
   status: outdated
   summary: Cross-platform backup tool with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication
   maintainers:
     - bigras.bruno@gmail.com
+    - nix@blenderfreaky.de
+    - nadir-ishiguro@github
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
