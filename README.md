@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,239 · **Forks**: 879 · **Open issues**: 1,923 · **Contributors**: 178
+- **Stars**: 15,248 · **Forks**: 884 · **Open issues**: 1,925 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3369 · **Open PRs**: 189 · **Closed issues**: 1105 · **Open issues**: 818 · **Commits**: 4446
+- **Releases**: 86 · **Merged PRs**: 3369 · **Open PRs**: 193 · **Closed issues**: 1105 · **Open issues**: 820 · **Commits**: 4446
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 63 | 37 | 2 | 18 | 57 |
-| last60d | 2026-11-01 | 0 | 119 | 58 | 3 | 42 | 124 |
-| 90d | 2026-10-02 | 0 | 164 | 76 | 6 | 59 | 166 |
-| last180d | 2026-07-04 | 0 | 283 | 112 | 14 | 93 | 286 |
-| 360d | 2026-01-05 | 2 | 481 | 143 | 28 | 183 | 483 |
-| last720d | 2025-01-10 | 11 | 891 | 166 | 105 | 371 | 896 |
+| 30d | 2026-12-02 | 0 | 60 | 41 | 2 | 20 | 57 |
+| last60d | 2026-11-02 | 0 | 119 | 62 | 3 | 44 | 124 |
+| 90d | 2026-10-03 | 0 | 162 | 80 | 6 | 61 | 166 |
+| last180d | 2026-07-05 | 0 | 283 | 116 | 14 | 94 | 286 |
+| 360d | 2026-01-06 | 2 | 481 | 147 | 28 | 184 | 483 |
+| last720d | 2025-01-11 | 11 | 891 | 170 | 105 | 373 | 894 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:13:53Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:59Z._
