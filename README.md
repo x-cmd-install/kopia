@@ -30,8 +30,8 @@ Overall score: **6.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 7/15 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 7/15 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,248 · **Forks**: 884 · **Open issues**: 1,925 · **Contributors**: 178
+- **Stars**: 15,262 · **Forks**: 886 · **Open issues**: 1,929 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 3369 · **Open PRs**: 193 · **Closed issues**: 1105 · **Open issues**: 820 · **Commits**: 4446
+- **Releases**: 86 · **Merged PRs**: 3369 · **Open PRs**: 202 · **Closed issues**: 1105 · **Open issues**: 824 · **Commits**: 4446
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 60 | 41 | 2 | 20 | 57 |
-| last60d | 2026-11-02 | 0 | 119 | 62 | 3 | 44 | 124 |
-| 90d | 2026-10-03 | 0 | 162 | 80 | 6 | 61 | 166 |
-| last180d | 2026-07-05 | 0 | 283 | 116 | 14 | 94 | 286 |
-| 360d | 2026-01-06 | 2 | 481 | 147 | 28 | 184 | 483 |
-| last720d | 2025-01-11 | 11 | 891 | 170 | 105 | 373 | 894 |
+| 30d | 2026-12-03 | 0 | 59 | 50 | 2 | 24 | 57 |
+| last60d | 2026-11-03 | 0 | 118 | 70 | 3 | 47 | 124 |
+| 90d | 2026-10-04 | 0 | 158 | 88 | 6 | 64 | 166 |
+| last180d | 2026-07-06 | 0 | 283 | 125 | 14 | 98 | 286 |
+| 360d | 2026-01-07 | 2 | 481 | 156 | 28 | 187 | 483 |
+| last720d | 2025-01-12 | 11 | 891 | 179 | 105 | 377 | 893 |
 
 ## Release assets
 
@@ -123,4 +123,4 @@ Install metadata for kopia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:59Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:16:05Z._
